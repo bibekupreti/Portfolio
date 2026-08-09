@@ -1,9 +1,9 @@
 import { Navbar } from "@/components/Navbar/Navbar"
 import { Hero } from "@/components/Hero/Hero"
-import { Footer } from "@/components/Footer/Footer"
 import { Experience } from "./components/Experience/Experience"
 import { Projects } from "./components/Projects/Projects"
 import { About } from "./components/About/About"
+import { Contact } from "./components/Contact/Contact"
 
 export function App() {
   return (
@@ -11,11 +11,11 @@ export function App() {
       <Navbar />
       <main id="content">
         <Hero />
+        <Projects />
+        <Experience />
+        <About />
+        <Contact />
       </main>
-      <Projects/>
-      <Experience/>
-      <About/>
-      <Footer />
     </>
   )
 }

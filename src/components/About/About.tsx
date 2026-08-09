@@ -7,7 +7,7 @@ import styles from "./About.module.css"
 
 export function About() {
     return (
-        <section id="about" className="section">
+        <section id="about">
             <Container>
                 <SectionHeading
                     eyebrow="About"
