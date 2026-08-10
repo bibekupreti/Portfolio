@@ -88,7 +88,7 @@
 
     margin: 0.9rem 0 0;
 
-    font-size: 0.9rem;
+    font-size: var(--text-sm);
 
     line-height: 1.7;
 
@@ -229,7 +229,7 @@
 .social:hover {
     transform: translateY(-2px);
 
-    color: var(--color-primary-fg);
+    color: var(--primary-500);
 
     background: var(--color-primary);
 

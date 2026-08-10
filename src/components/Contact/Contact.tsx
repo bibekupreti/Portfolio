@@ -1,11 +1,8 @@
-import { FiArrowUpRight, FiMail } from "react-icons/fi"
-import { motion } from "framer-motion"
-
 import { Container } from "@/components/Container/Container"
 import { SectionHeading } from "@/components/Shared/SectionHeading"
 import { Reveal } from "@/components/Shared/Reveal"
 
-import { profile, socials } from "@/data/profile"
+import { socials } from "@/data/profile"
 
 import styles from "./Contact.module.css"
 
@@ -31,33 +28,11 @@ export function Contact() {
                             </h3>
 
                             <p className={styles.description}>
-                                Whether it's an iOS opportunity, a product idea,
-                                or an interesting problem to solve, feel free to
-                                reach out.
+                                I'm open to exciting iOS opportunities, thoughtful products,
+                                and interesting engineering challenges. If you think we could
+                                build something great together, let's talk.
                             </p>
 
-                            <motion.a
-                                href={`mailto:${profile.email}`}
-                                className={styles.email}
-                                whileHover={{ x: 4 }}
-                                transition={{
-                                    duration: 0.2,
-                                    ease: [0.22, 1, 0.36, 1],
-                                }}
-                            >
-                                <span className={styles.emailIcon}>
-                                    <FiMail aria-hidden="true" />
-                                </span>
-
-                                <span className={styles.emailText}>
-                                    {profile.email}
-                                </span>
-
-                                <FiArrowUpRight
-                                    className={styles.arrow}
-                                    aria-hidden="true"
-                                />
-                            </motion.a>
                         </div>
 
                         <div className={styles.side}>

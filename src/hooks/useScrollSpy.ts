@@ -1,9 +1,5 @@
 import { useEffect, useState } from "react"
 
-/**
- * Tracks which section is currently in view and returns its id.
- * Uses IntersectionObserver for performance (no scroll listeners).
- */
 export function useScrollSpy(ids: string[], offset = 0.4): string {
     const [activeId, setActiveId] = useState(ids[0] ?? "")
 

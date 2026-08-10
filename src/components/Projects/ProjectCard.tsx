@@ -71,13 +71,14 @@ export function ProjectCard({ project }: ProjectCardProps) {
                                     <FiGithub />
                                 </a>
                             )}
-
-                            <span
-                                className={styles.arrowButton}
-                                aria-hidden="true"
-                            >
-                                <FiArrowUpRight />
-                            </span>
+                            {project.appStoreUrl && (
+                                <span
+                                    className={styles.arrowButton}
+                                    aria-hidden="true"
+                                >
+                                    <FiArrowUpRight />
+                                </span>
+                            )}
                         </div>
                     </div>
 
@@ -91,7 +92,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
                     <div className={styles.capabilities}>
                         <span className={styles.capabilityLabel}>
-                            Built with
+                            Built with :
                         </span>
 
                         <ul className={styles.features}>

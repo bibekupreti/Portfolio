@@ -41,6 +41,7 @@ export function Hero() {
                             <Button
                                 as="a"
                                 href={profile.resumeUrl}
+                                download="Bibek-Upreti-Resume.pdf"
                                 variant="secondary"
                                 iconEnd={<FiDownload />}
                             >
@@ -64,7 +65,7 @@ export function Hero() {
                         <div className={styles.dots} aria-hidden="true" />
                         <img
                             src={portrait}
-                            alt={`Portrait of ${profile.name}, ${profile.email}`}
+                            alt={`Portrait of ${profile.name}, iOS Developer`}
                             className={styles.portrait}
                             width={520}
                             height={640}

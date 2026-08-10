@@ -4,7 +4,7 @@
 
 .section {
     position: relative;
-    padding: clamp(4rem, 7vw, 7rem) 0;
+    padding: clamp(2rem, 4vw, 4rem) 0;
 }
 
 .heading {
@@ -48,7 +48,7 @@
 
     gap: clamp(1.5rem, 3vw, 3.5rem);
 
-    align-items: start;
+    align-items: center;
 
     padding: clamp(2rem, 3.5vw, 3rem);
 
@@ -92,7 +92,7 @@
 .date {
     margin: 0;
 
-    font-size: 0.78rem;
+    font-size: var(--text-sm);
     font-weight: 600;
 
     line-height: 1.4;
@@ -103,7 +103,7 @@
 }
 
 .type {
-    font-size: 0.72rem;
+    font-size: var(--text-sm);
     font-weight: 500;
 
     color: var(--color-fg-muted);
@@ -161,7 +161,7 @@
 
     margin: 1rem 0 0;
 
-    font-size: 0.9rem;
+    font-size: var(--text-sm);
 
     line-height: 1.7;
 
@@ -191,7 +191,7 @@
 
     padding-left: 1.1rem;
 
-    font-size: 0.82rem;
+    font-size: var(--text-sm);
 
     line-height: 1.55;
 
@@ -231,7 +231,7 @@
 
     white-space: nowrap;
 
-    font-size: 0.78rem;
+    font-size: var(--text-sm);
     font-weight: 600;
 
     color: var(--color-fg-soft);

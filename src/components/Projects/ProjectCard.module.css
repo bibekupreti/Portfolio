@@ -61,113 +61,69 @@
 
 
 /* =========================================================
-   MEDIA
+MEDIA
 ========================================================= */
 
 .media {
     position: relative;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
     width: 100%;
-
     aspect-ratio: 16 / 10;
 
     overflow: hidden;
 
-    background:
-        linear-gradient(145deg,
-            color-mix(in srgb,
-                var(--color-primary) 6%,
-                var(--color-bg-subtle)),
-            var(--color-bg-subtle));
+    background: var(--color-bg-subtle);
 }
 
 
 /* =========================================================
-   IMAGE
+IMAGE
 ========================================================= */
 
 .media img {
-    position: relative;
+    position: absolute;
+
+    inset: 0;
 
     z-index: 2;
 
     display: block;
 
-    width: 84%;
-    height: 84%;
+    width: 100%;
+    height: 100%;
 
-    object-fit: contain;
-
-    filter:
-        drop-shadow(0 20px 32px rgba(0, 0, 0, 0.12));
+    object-fit: cover;
+    object-position: center;
 
     transition:
-        transform 650ms cubic-bezier(0.22, 1, 0.36, 1),
-        filter 500ms ease;
-}
-
-
-.card:hover .media img {
-    transform: scale(1.035);
-
-    filter:
-        drop-shadow(0 25px 40px rgba(0, 0, 0, 0.15));
+        transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 
 /* =========================================================
-   PRIMARY COLOR GLOW
+HOVER
+========================================================= */
+
+.card:hover .media img {
+    transform: scale(1.02);
+}
+
+
+/* =========================================================
+GLOW
 ========================================================= */
 
 .mediaGlow {
-    position: absolute;
-
-    left: 50%;
-    top: 50%;
-
-    width: 65%;
-    height: 65%;
-
-    transform: translate(-50%, -50%);
-
-    background:
-        radial-gradient(circle,
-            color-mix(in srgb,
-                var(--color-primary) 13%,
-                transparent),
-            transparent 70%);
-
-    filter: blur(28px);
-
-    pointer-events: none;
+    display: none;
 }
 
 
 /* =========================================================
-   IMAGE FADE
+FADE
 ========================================================= */
 
 .mediaFade {
-    position: absolute;
-
-    inset: auto 0 0;
-
-    height: 35%;
-
-    background:
-        linear-gradient(to bottom,
-            transparent,
-            color-mix(in srgb,
-                var(--color-bg-subtle) 55%,
-                transparent));
-
-    z-index: 3;
-
-    pointer-events: none;
+    display: none;
 }
 
 
@@ -348,7 +304,7 @@
 }
 
 .capabilityLabel {
-    font-size: 0.72rem;
+    font-size: 1rem;
     font-weight: 600;
 
     letter-spacing: 0.06em;
@@ -382,12 +338,11 @@
 
     margin: 0;
 
-    font-size: 0.84rem;
+    font-size: var(--text-sm);
     line-height: 1.55;
 
     color: var(--color-fg-soft);
 }
-
 
 /* =========================================================
    PRIMARY COLOR BULLET
@@ -406,11 +361,9 @@
     background: var(--primary-500);
 
     box-shadow:
-        0 0 0 3px color-mix(
-            in srgb,
+        0 0 0 3px color-mix(in srgb,
             var(--color-primary-700) 10%,
-            transparent
-        );
+            transparent);
 }
 
 /* =========================================================
