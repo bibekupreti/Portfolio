@@ -4,6 +4,7 @@ import { Experience } from "./components/Experience/Experience"
 import { Projects } from "./components/Projects/Projects"
 import { About } from "./components/About/About"
 import { Contact } from "./components/Contact/Contact"
+import { Analytics } from "@vercel/analytics/react"
 
 export function App() {
   return (
@@ -16,6 +17,7 @@ export function App() {
         <About />
         <Contact />
       </main>
+      <Analytics/>
     </>
   )
 }
