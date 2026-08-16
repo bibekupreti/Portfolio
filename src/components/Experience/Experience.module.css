@@ -69,9 +69,21 @@
    SEPARATOR
    ========================================================= */
 
-.item+.item {
-    border-top: 1px solid var(--primary-100);
+.item + .item {
+  position: relative; /* needed for pseudo-element positioning */
 }
+
+.item + .item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 1.8rem;      
+  right: 1.8rem;     
+  height: 1px;
+  background-color: var(--primary-500);
+  opacity: 0.2;
+}
+
 
 
 /* =========================================================

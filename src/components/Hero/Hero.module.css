@@ -198,8 +198,8 @@
 
     background:
         radial-gradient(60% 60% at 50% 40%,
-            rgba(108, 92, 231, 0.28),
-            rgba(108, 92, 231, 0) 70%);
+            var(--primary-50),
+            var(--primary-50));
 
     filter: blur(10px);
 
@@ -223,7 +223,7 @@
     height: 120px;
 
     background-image:
-        radial-gradient(var(--border-strong) 1.5px,
+        radial-gradient(var(--primary-600) 1.5px,
             transparent 1.5px);
 
     background-size: 16px 16px;
