@@ -6,7 +6,8 @@ import { HeroStats } from "./HeroStats"
 import { TechMarquee } from "./TechMarquee"
 import { profile, socials } from "@/data/profile"
 import { blurReveal, fadeUp, stagger } from "@/utils/motion"
-import portrait from "@/assets/images/profile.png"
+// import portrait from "@/assets/images/profile.png"
+import portrait from "@/assets/images/bibek.png"
 import styles from "./Hero.module.css"
 
 export function Hero() {

@@ -42,7 +42,8 @@
 
 /* Variants */
 .primary {
-    background: linear-gradient(180deg, var(--primary-500), var(--primary-600));
+    /* background: linear-gradient(180deg, var(--primary-500), var(--primary-600)); */
+    background: var(--primary-500);
     color: #fff;
     box-shadow: var(--shadow-glow);
 }

@@ -64,7 +64,7 @@
 }
 
 .linkActive {
-    color: var(--primary-600);
+    color: var(--primary-500);
 }
 
 .indicator {
@@ -98,6 +98,7 @@
     background: var(--surface-raised);
     box-shadow: inset 0 0 0 1px var(--border);
     transition: background-color var(--dur-fast) var(--ease-out);
+    background-color: var(--primary-50);
 }
 
 .menuBtn:hover {
