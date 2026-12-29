@@ -8,8 +8,6 @@ The project focuses on clean design, maintainable frontend architecture, smooth 
 
 🚀 **[View the live portfolio](YOUR_DEPLOYED_URL)**
 
-> Replace `YOUR_DEPLOYED_URL` with your deployed portfolio URL after deployment.
-
 ---
 
 ## About
